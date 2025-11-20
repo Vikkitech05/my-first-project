@@ -1,0 +1,29 @@
+.sidebar{
+  background-color:white;
+  position: fixed;
+  bottom: 0;
+  top: 50px;
+  width: 75px;
+  left: 0px;
+  display: block;
+  padding-top: 10px;
+  font-size: 11px;
+  z-index: 101;
+}
+.box{
+  height: 70px;
+  margin-bottom: 2px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: arial;
+}
+.box:hover{
+  background-color: rgb(240, 240, 240);
+  cursor: pointer;
+}
+.side_icon{
+  height: 25px;
+  padding-bottom: 5px;
+}

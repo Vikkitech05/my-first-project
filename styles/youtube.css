@@ -1,0 +1,62 @@
+      .image1{ 
+        width: 100%;
+      }
+      .thumb{
+       position: relative;
+      }
+      .time1{
+        position: absolute;
+        background-color: black;
+        color: white;
+        bottom: 10px;
+        right: 10px;
+        font-family: arial;
+        font-weight: bold;
+        padding-left: 5px;
+        padding-right: 5px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        border-radius: 3px;
+      }
+      .profile1{
+        width: 40px;
+        border-radius: 50px;
+      }
+      
+      .title{
+        width: 300px;
+        display: inline-block;
+        font-weight: bold;
+        vertical-align: middle;
+        margin-left: 16px;
+        margin-bottom: 16px;
+        
+      }
+      .author{
+        margin-left: 16px;
+        color: rgb(100, 99, 99);
+        width: 300px;
+        margin-bottom: 8px;
+      }
+      .duration{
+        margin-left: 16px;
+        color: rgb(100, 99, 99);
+        width: 300px;
+      }
+      .video_preview{
+        width: 100%;
+      }
+
+      .grid_video_info{
+        display: grid;
+        grid-template-columns: 40px 1fr;
+      }
+      .view_layout{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr; 
+        column-gap: 13px;
+        row-gap: 35px;
+        padding: 20px;
+      }
+
+
